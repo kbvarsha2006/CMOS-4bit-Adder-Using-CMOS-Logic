@@ -1,0 +1,23 @@
+4-BIT CMOS ADDER - SIGNAL CONNECTIVITY LVS REPORT
+
+Tool: Netgen 1.5.133
+
+RESULT: PASS - SIGNAL CONNECTIVITY COMPARISON
+
+Reference: Yosys Sky130 mapped netlist
+Layout: Magic extracted routed-layout netlist
+
+Verified:
+- 12 standard-cell instances matched uniquely
+- 8 XNOR cells
+- 4 majority cells
+- 21 nets matched
+- 14 signal pins matched
+- Netgen: Circuits match uniquely
+
+LIMITATION:
+Power pins were excluded from this comparison.
+Full power-aware LVS and physical power distribution
+network (PDN) verification are not yet completed.
+
+This report is not a full physical sign-off.
